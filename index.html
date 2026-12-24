@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baft Privacy Policy</title>
+<style>
+:root{color-scheme:light dark}
+body{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 4rem;font:1rem/1.6 system-ui,sans-serif;color:#1a1a1a;background:#fff;overflow-wrap:break-word}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 .5rem}
+h2{font-size:1.2rem;margin:2.2rem 0 .5rem}
+li{margin:.3rem 0}
+a{color:#b3231a}
+@media(prefers-color-scheme:dark){body{color:#eee;background:#111}a{color:#ff8a80}}
+</style>
+</head>
+<body>
+<h1>Baft Privacy Policy</h1>
+<p><em>Last updated: 24 December 2026</em></p>
+<p>Baft ("the app") helps you catalogue your own clothes and outfit inspiration. This policy explains what data the app handles and where it goes.</p>
+<h2>Data stored on your phone</h2>
+<ul>
+<li>Photos you add, and the crops of individual items made from them</li>
+<li>Catalogue details (names, brands, categories, colours, seasons, notes, source links)</li>
+<li>Your profile, if you fill it in: name, height, weight, skin tone, undertone, hair colour, body shape, fit preference, favourite colours, profile photos</li>
+<li>Your Gemini API key(s), stored encrypted</li>
+<li>If you sign in: your Google account's email address and name</li>
+<li>App settings, the list of Pinterest boards you sync, and shared links still waiting for a picture</li>
+</ul>
+<p>Baft runs no servers of its own. We (the developer) never receive this data. It is left out of Android's cloud backup, and uninstalling the app deletes it from the phone. (If you move to a new phone with Android's direct phone-to-phone transfer, your closet may be copied across; your API keys are not.)</p>
+<p>If the closet file is ever damaged, Baft keeps the damaged file and the save before it on your phone, so your closet can be recovered. Uninstalling removes them too.</p>
+<h2>Your account and backup</h2>
+<p>You can try Baft as a guest, without signing in. To go on after the trial, you sign in with Google. Baft then keeps a backup of your closet in <strong>your own Google Drive</strong>, in a hidden folder that belongs to Baft: your photos, catalogue details, profile, settings, board list, waiting links and Gemini API keys. Baft asks Google only for access to that one folder and cannot see any other file in your Drive. The developer has no access to it. The backup is there so your closet returns when you reinstall Baft or change phones and sign in again.</p>
+<p>Uninstalling Baft does <strong>not</strong> delete the backup. To delete it, choose <strong>Me → your account → Delete my backup</strong> in the app, or remove Baft's data in Google Drive on the web (Settings → Manage apps). Signing out stops backing up and leaves the existing backup in place.</p>
+<p>Baft's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+<h2>Data sent to third parties</h2>
+<p><strong>Google (Gemini API).</strong> When a photo is catalogued, Baft sends that photo to Google's Gemini API, together with instructions. Details hidden in photos, such as where they were taken, are removed when you add them. If you filled in your profile, a short text summary of it (for example "height 178 cm; skin tone: medium; prefers a relaxed fit") is sent with inspiration photos, so the AI can write a "For you" note. During the guest trial this goes through Google's Firebase AI Logic service in Baft's own Firebase project. After that it goes with <strong>your own</strong> API keys, which you set up in the app. Either way it is processed by Google under its terms: <a href="https://ai.google.dev/gemini-api/terms">https://ai.google.dev/gemini-api/terms</a> and <a href="https://firebase.google.com/terms">https://firebase.google.com/terms</a>. Google states that, on the free tier, content may be used to improve its products. The developer does not receive or store your photos; Google's Firebase usage dashboard only shows request counts.</p>
+<p><strong>Pinterest.</strong> If you add a Pinterest board, Baft downloads that public board's feed and its pin images from Pinterest. No Pinterest login is used, and nothing about you is sent to Pinterest beyond a normal web request.</p>
+<p><strong>Links you share to Baft.</strong> If you share a link (from Instagram or a shop, for example), Baft opens that page to get its preview picture. That website, and wherever it stores the picture, sees a normal web request, including your IP address. Baft adds no details about you. For an Instagram post, Baft opens Instagram's public embed page in a hidden browser view, without logging in. That page runs Instagram's own scripts, and Baft clears its cookies and stored data afterwards. For a reel, Baft also downloads its video to your phone, takes still pictures from it and sends those to the AI to find the fits. The video and the pictures it doesn't use are deleted right after. You can turn this off with Check whole reels in the Me tab. It only uses encrypted (HTTPS) connections.</p>
+<p><strong>Links you open.</strong> "Find it online" opens the shop you choose (or Google Shopping) with a short description of the piece as the search, and source links open in your browser or the site's app. Those sites have their own privacy policies.</p>
+<p><strong>Reminders.</strong> If you switch on "For you" reminders, your phone works them out and shows them itself. Nothing is sent anywhere for them.</p>
+<h2>What Baft does not do</h2>
+<ul>
+<li>No ads, no analytics, no tracking, no selling of data</li>
+<li>No access to your contacts, location or files beyond the photos you pick or share to it</li>
+</ul>
+<h2>Children</h2>
+<p>Baft is not directed at children under 13.</p>
+<h2>Your choices</h2>
+<p>You can edit or delete any item, photo or profile detail in the app at any time, delete your backup, and uninstall the app to remove everything from your phone.</p>
+<h2>Contact</h2>
+<p>Use the developer contact on Baft's Google Play page.</p>
+</body>
+</html>
